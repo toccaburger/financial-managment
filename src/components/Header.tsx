@@ -3,7 +3,7 @@ import type { HeaderProps } from "../types";
 export default function Header({ setCustomerName, setCustomerError, setIsCustomerModalOpen }: HeaderProps) {
 
     return (
-        <header className="flex items-center justify-between mb-10">
+        <header className="flex flex-col gap-4 mb-10">
           <div>
             <h1 className="text-2xl font-bold text-gray-900">
               Controle financeiro

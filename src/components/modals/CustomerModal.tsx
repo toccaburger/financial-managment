@@ -44,11 +44,10 @@ export default function CustomerModal({
         )}
 
         <div className="flex justify-end gap-2">
-          <button onClick={onClose}>
+          <button onClick={onClose} className="rounded-md bg-red-600 p-1 text-sm font-medium text-white hover:bg-red-700">
             Cancelar
           </button>
-
-          <button onClick={onSubmit}>
+          <button onClick={onSubmit} className="rounded-md bg-green-600 p-1 text-sm font-medium text-white hover:bg-green-700">
             Cadastrar
           </button>
         </div>

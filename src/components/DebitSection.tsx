@@ -68,7 +68,7 @@ export default function DebitSection({
                   </div>
 
                   <div className="shrink-0 text-right">
-                    <p className="text-xs text-gray-500">Saldo devedor</p>
+                    <p className="text-xs text-gray-500">{debt > 0 ? 'Em aberto' : 'Fechado'}</p>
 
                     <p
                       className={`font-bold ${
