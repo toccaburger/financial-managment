@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="mt-auto py-6 text-center text-sm text-gray-500">
+    <footer className="mt-auto py-8 text-center text-sm text-gray-500">
       <p>
         Desenvolvido por{" "}
         <span className="font-semibold text-gray-700">

@@ -85,7 +85,7 @@ export default function App() {
   // Render
 
   return (
-    <main className="min-h-screen bg-gray-100 px-4 py-8 flex flex-col">
+    <main className="min-h-screen bg-gray-100 px-4 pt-8 flex flex-col">
       <div className="self-center w-2/6 min-w-fit space-y-6">
 
         <Header
