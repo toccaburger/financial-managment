@@ -30,7 +30,7 @@ export default function PurchaseModal({
         <div className="space-y-4">
           <div>
             <label className="mb-1 block text-sm font-medium text-gray-700">
-              Descrição do produto
+              Produto
             </label>
 
             <input
@@ -45,7 +45,7 @@ export default function PurchaseModal({
 
           <div>
             <label className="mb-1 block text-sm font-medium text-gray-700">
-              Valor da unidade
+              Preço
             </label>
 
             <input

@@ -34,7 +34,7 @@ export default function CustomerModal({
             onKeyDown={(event) => {
               if (event.key === "Enter") onSubmit();
             }}
-            placeholder="Ex.: Maria Silva"
+            placeholder="Nome do cliente"
             className="w-full rounded-lg border border-gray-300 px-4 py-3 outline-none focus:border-blue-500"
           />
         </div>
